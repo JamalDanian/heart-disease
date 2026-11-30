@@ -1,0 +1,91 @@
+{
+  "model_version": 1,
+  "algorithm": "logistic_regression",
+  "threshold": 0.5,
+  "numeric_features": [
+    "age",
+    "blood_pressure",
+    "cholesterol",
+    "bmi",
+    "physical_activity",
+    "stress_level"
+  ],
+  "categorical_features": [
+    "sex",
+    "smoker",
+    "diabetes",
+    "family_history"
+  ],
+  "target": "heart_disease",
+  "preprocessor": {
+    "means": {
+      "age": 54.864,
+      "blood_pressure": 132.874,
+      "cholesterol": 221.5,
+      "bmi": 29.0204,
+      "physical_activity": 2.048,
+      "stress_level": 4.876
+    },
+    "scales": {
+      "age": 14.300681941781658,
+      "blood_pressure": 26.392084495166348,
+      "cholesterol": 43.819744408200286,
+      "bmi": 6.394549541601816,
+      "physical_activity": 1.4204562647262322,
+      "stress_level": 2.5924166331822516
+    },
+    "categories": {
+      "sex": [
+        "Female",
+        "Male"
+      ],
+      "smoker": [
+        "No",
+        "Yes"
+      ],
+      "diabetes": [
+        "No",
+        "Yes"
+      ],
+      "family_history": [
+        "No",
+        "Yes"
+      ]
+    }
+  },
+  "intercept": 0.09959660408996511,
+  "weights": [
+    -0.10943056893845798,
+    -0.12254421105446033,
+    0.015505653212697063,
+    0.057493084973578766,
+    0.092543160608948,
+    0.0010345322809148538,
+    -0.04071304167724254,
+    0.05143796117972824,
+    -0.17548844984953152,
+    0.1862133693520168,
+    0.018134691806262974,
+    -0.0074097723037772345,
+    0.00011655783829628727,
+    0.010608361664189422
+  ],
+  "training_rows": 500,
+  "evaluation": {
+    "method": "stratified 80/20 holdout; preprocessing fit on training split only",
+    "seed": 42,
+    "accuracy": 0.54,
+    "precision": 0.5555555555555556,
+    "recall": 0.660377358490566,
+    "f1": 0.6034482758620691,
+    "roc_auc": 0.483741469289442,
+    "confusion_matrix": {
+      "true_negative": 19,
+      "false_positive": 28,
+      "false_negative": 18,
+      "true_positive": 35
+    },
+    "test_rows": 100
+  },
+  "warning": "Trained on synthetic data for educational use only. Not validated for clinical decisions or future disease onset."
+}
